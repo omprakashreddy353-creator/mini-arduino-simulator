@@ -1,0 +1,100 @@
+body {
+  font-family: Arial;
+  background: #f2f6ff;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  padding: 10px;
+}
+
+#main {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* LEFT PALETTE */
+#palette {
+  width: 180px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CANVAS */
+#workspace {
+  margin-left: 20px;
+  background: #ffffff;
+  padding: 15px;
+  width: 450px;
+  min-height: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+  background: #4a6cff;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin: 5px 0;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #324ee0;
+}
+
+/* Arduino board */
+.board {
+  border: 2px solid #20b2aa;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+/* Components */
+.part {
+  border: 1px dashed #555;
+  padding: 6px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+/* Wiring */
+#connections {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* LED */
+#ledLamp {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: gray;
+  margin-top: 10px;
+  transition: box-shadow 0.3s, background 0.3s;
+}
+
+/* Code box */
+#codeBox {
+  border: 1px solid #aaa;
+  padding: 10px;
+  margin: 15px;
+  background: #fff;
+  display: none;
+}
+
+/* Select dropdown */
+select {
+  width: 100%;
+  padding: 5px;
+  margin-top: 5px;
+}

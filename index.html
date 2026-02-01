@@ -1,0 +1,69 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Arduino simuator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Mini Arduino Simulator</h2>
+
+<div id="main">
+
+  <div id="palette">
+    <h4>Components</h4>
+    <button onclick="addBoard()">Arduino Uno</button>
+    <button onclick="addLED()">LED</button>
+    <button onclick="addButton()">Push Button</button>
+  </div>
+
+  <div id="workspace">
+    <h4>Canvas</h4>
+
+    <div id="boardArea"></div>
+    <div id="ledArea"></div>
+    <div id="buttonArea"></div>
+
+
+    <div id="connections"></div>
+
+   <div id="controls">
+   <div style="display:flex; gap:10px;">
+    <button onclick="startSim()">Start</button>
+    <button onclick="stopSim()">Stop</button>
+   </div>
+
+   <button onclick="toggleCode()">Code View</button>
+
+  <div id="statusText">Simulation Stopped</div>
+</div>
+
+
+    <div id="pinConfig">
+      LED Pin:
+      <select id="ledSelect" onchange="changeLedPin()"></select>
+
+      Button Pin:
+      <select id="btnSelect" onchange="changeBtnPin()"></select>
+    </div>
+
+    <button id="virtualBtn"
+     onclick="press()"
+     onmouseleave="release()">Push Button (Sim)
+    </button>
+
+
+    <div id="ledLamp"></div>
+
+  </div>
+
+</div>
+
+<pre id="codeBox"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
